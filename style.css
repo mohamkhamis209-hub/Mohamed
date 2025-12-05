@@ -1,0 +1,156 @@
+/* إعدادات الجسم */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #2a3b3f; /* خلفية داكنة للصفحة */
+    color: #ffffff; /* النص باللون الأبيض */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* البرواز الرئيسي */
+.container {
+    background-color: #3c4e53; /* خلفية داكنة */
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+/* الهيدر مع صورة */
+.header-box {
+    background-color: #4aa3a0; /* خلفية هادئة */
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.header-box h1 {
+    font-size: 26px;
+}
+
+.header-box p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.header-box img {
+    border-radius: 50%; /* جعل الصورة دائرية */
+    width: 80px; /* تحديد حجم الصورة */
+    height: 80px; /* تحديد حجم الصورة */
+    object-fit: cover;
+    margin-top: 10px;
+}
+
+/* البرواز المنقط لاختيار الملف */
+.file-upload-box {
+    display: inline-block;
+    padding: 15px 25px; /* تصغير الحواف الداخلية */
+    border: 2px dashed #4aa3a0;
+    border-radius: 12px;
+    background-color: #3c4e53; /* خلفية داكنة للمربع */
+    text-align: center;
+    margin: 20px auto; /* لتوسيط المربع */
+    width: 100%; /* عرض المربع 100% من المحتوى */
+    max-width: 350px; /* تحديد أقصى عرض */
+}
+
+.file-upload-box input[type="file"] {
+    display: none;
+}
+
+.file-upload-box label {
+    font-size: 14px; /* تصغير حجم الخط */
+    color: white;
+    cursor: pointer;
+    padding: 8px 20px; /* تقليص حجم الأزرار */
+    display: inline-block;
+    border-radius: 8px;
+    background-color: #4aa3a0;
+    transition: 0.3s;
+}
+
+.file-upload-box label:hover {
+    background-color: #3b8885;
+}
+
+/* صورة المعاينة */
+#preview {
+    display: block;
+    margin: 10px auto 0;
+    max-width: 100px;  /* تصغير الصورة */
+    max-height: 100px; /* تصغير الصورة */
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #cfd8dc;
+    object-fit: cover;
+}
+
+/* زر تحليل الصورة */
+.analyze-box {
+    display: inline-block;
+    padding: 15px 30px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    border: 2px solid #4aa3a0;
+    border-radius: 12px;
+    background-color: #3c4e53;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+
+.analyze-box button {
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4aa3a0;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.analyze-box button:hover {
+    background-color: #3b8885;
+    transform: translateY(-2px);
+}
+
+/* نتيجة التحليل */
+#result-box {
+    display: block;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    border: 2px solid #4aa3a0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#result {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2e4a62;
+}
+
+#explanation {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #444;
+}
+
+/* تخصيص الهيدر الذي يحتوي على اسمك والمدرسة */
+.header-info {
+    font-size: 14px;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.header-info p {
+    margin: 5px 0;
+}

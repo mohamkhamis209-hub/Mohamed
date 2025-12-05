@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkinAI Pro - 7 Classes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- الهيدر مع صورة -->
+        <div class="header-box">
+            <h1>تحليل الصور الجلدية</h1>
+            <p>اختبر الصورة واتعرف على حالتها الجلدية</p>
+            <img src="path_to_your_image.jpg" alt="Image" /> <!-- هنا ضيف رابط صورتك -->
+        </div>
+
+        <!-- معلومات الشخص -->
+        <div class="header-info">
+            <p>الاسم: محمد خميس فوزي</p>
+            <p>المدرسة: صلاح سالم الثانوية بنين</p>
+        </div>
+
+        <!-- اختيار الملف -->
+        <div class="file-upload-box">
+            <input type="file" id="imageInput" accept="image/*">
+            <label for="imageInput">اختر صورة لتحليلها</label>
+            <img id="preview" src="#" alt="صورة المعاينة" style="display:none;">
+        </div>
+
+        <!-- زر التحليل -->
+        <div class="analyze-box">
+            <button id="analyzeBtn">تحليل الصورة</button>
+        </div>
+
+        <!-- النتيجة والتفسير -->
+        <div id="result-box" style="display:none;">
+            <div id="result"></div>
+            <div id="explanation"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
